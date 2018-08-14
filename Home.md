@@ -8,3 +8,21 @@
 * [picocli Manual](https://github.com/remkop/picocli/wiki/Manual-(3.0.0-SNAPSHOT))
 * [Autocomplete for Java Command Line Applications](https://picocli.info/autocomplete.html)
 * [API Docs](https://picocli.info/apidocs/) (NB: [picocli.CommandLine](https://picocli.info/apidocs/picocli/CommandLine.html))
+
+## Case Study: Developing a CLI for application of ASF Velocity templates onto arbitary Data Publisher services
+
+* NB: TL JOT - [RoboVM port (java/robovm) for FreeBSD Operating Systems - Notes](https://github.com/thinkum-contrib/robovm_java_port_fbsd/wiki) [Wiki Page]
+
+    * Concept:  _Port Makefile templates_ library for FreeBSD ports; bundling with OSGi; bundle distribution with Eclipse P2 repositories, for "Stand-alone" OSGi frameworks, and for IntelliJ
+
+    * Concept of Application: "Typed Iterator" pattern - _Velocity templates_ application onto arbitrary _data publisher_ and _template source_ services
+
+        * NB: DDS pub/sub model cf. OpenDDS (principally with regards to message-oriented data services. It may be a challenge to apply templates onto any continuous data stream services, alternately)
+
+        * NB: [VFS commons](https://commons.apache.org/proper/commons-vfs/) - ASF
+
+        * Host Filesystem as a Data Source (??)
+
+        * Archive Filesystem as a Data Source (??)
+
+        * General architectural concept: _Data Source_ Traversal, Tokenization, and Data Properties API for Velocity Templates (NB: Provenance Metadata as _Data Property_)
