@@ -35,6 +35,11 @@
 
 * TBD: Distribution of the synthesized _autocompletion_ code
 
+## Tentative Case Study: CLI for Service Telemetry Management - JMX, OpenDMX - Servlet Applications and JOnAS 
+
+* NB: OSGi in JOnAS; OSGi shell implementations cf. picocli subcommands
+* TBD: Log Management for Java Service Applications, Site-Local Log Archiving Services
+
 ## Tentative Case Studies: CLI for Logic System Applications
 
 ### Tentative Case Study: CLI for PowerLOOM Applications in Java
