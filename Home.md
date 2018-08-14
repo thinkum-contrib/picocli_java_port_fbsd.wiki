@@ -41,6 +41,6 @@
 
 (TBD)
 
-### Tentative Case Study: CLI for Archival Provenance Data - EADv3, PREMIS, MODS, and BibTeX Compat.
+### Tentative Case Study: CLI for Archival Provenance Data - EAD v3, PREMIS, MODS, and BibTeX Compat.
 
 (TBD)
