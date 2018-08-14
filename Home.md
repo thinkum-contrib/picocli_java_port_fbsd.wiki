@@ -28,3 +28,9 @@
         * General architectural concept: _Data Source_ Traversal, Tokenization, and Data Properties API for Velocity Templates (NB: Provenance Metadata as _Data Property_)
 
 * picocli would be applied, in this case study, principally for processing of command line arguments to a "Template Application Tool"
+
+## Case Study: Generating _autocompletion_ configuration for Java ports in FreeBSD
+
+* ... may also be accomplished in application of _shell tool_ in Java
+
+* TBD: Distribution of the synthesized _autocompletion_ code
