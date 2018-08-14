@@ -11,9 +11,9 @@
 
 ## Case Study: Developing a CLI for application of ASF Velocity templates onto arbitary Data Publisher services
 
-* NB: TL JOT - [RoboVM port (java/robovm) for FreeBSD Operating Systems - Notes](https://github.com/thinkum-contrib/robovm_java_port_fbsd/wiki) [Wiki Page]
+* NB: TL JOT - [RoboVM port (java/robovm) for FreeBSD Operating Systems - Notes](https://github.com/thinkum-contrib/robovm_java_port_fbsd/wiki) - Further Details:
 
-    * Concept:  _Port Makefile templates_ library for FreeBSD ports; bundling with OSGi; bundle distribution with Eclipse P2 repositories, for "Stand-alone" OSGi frameworks, and for IntelliJ
+    * Concept:  _Port Makefile templates_ library for FreeBSD ports; bundling with OSGi _metadata_ and _dependency resolution_ for JAR archives; bundle _distribution_ with Eclipse P2 repositories, for "Stand-alone" OSGi frameworks, and for IntelliJ
 
     * Concept of Application: "Typed Iterator" pattern - _Velocity templates_ application onto arbitrary _data publisher_ and _template source_ services
 
@@ -26,3 +26,5 @@
         * Archive Filesystem as a Data Source (??)
 
         * General architectural concept: _Data Source_ Traversal, Tokenization, and Data Properties API for Velocity Templates (NB: Provenance Metadata as _Data Property_)
+
+* picocli would be applied, in this case study, principally for processing of command line arguments to a "Template Application Tool"
