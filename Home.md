@@ -31,6 +31,18 @@
 
 ## Case Study: Generating _autocompletion_ configuration for Java ports in FreeBSD
 
-* ... may also be accomplished in application of _shell tool_ in Java
+* ... may also be accomplished with application of a _shell tool_ in Java, using picocli
 
 * TBD: Distribution of the synthesized _autocompletion_ code
+
+## Tentative Case Study: CLI for PowerLOOM
+
+(TBD)
+
+## Tentative Case Study: CLI for "Java like librdf"
+
+(TBD)
+
+## Tentative Case Study: CLI for "ALL YOUR BASES ARE BELONG TO JAVA" (AYBABTJ)
+
+(J/K)
