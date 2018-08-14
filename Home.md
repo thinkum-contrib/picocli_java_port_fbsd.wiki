@@ -35,14 +35,12 @@
 
 * TBD: Distribution of the synthesized _autocompletion_ code
 
-## Tentative Case Study: CLI for PowerLOOM
+## Tentative Case Studies: CLI for Logic System Applications
+
+### Tentative Case Study: CLI for PowerLOOM Applications in Java
 
 (TBD)
 
-## Tentative Case Study: CLI for "Java like librdf"
+### Tentative Case Study: CLI for Archival Provenance Data - EADv3, PREMIS, MODS, and BibTeX Compat.
 
 (TBD)
-
-## Tentative Case Study: CLI for "ALL YOUR BASES ARE BELONG TO JAVA" (AYBABTJ)
-
-(J/K)
